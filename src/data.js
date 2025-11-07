@@ -6,10 +6,10 @@ export const FB_PAGE_URL = "https://www.facebook.com/plugins/page.php?href=https
 export const INSTA_EMBED_URL = "https://www.instagram.com/p/C_1B-TjP0Gj/embed";
 
 export const menuItems = [
-  { name: "Chicken Karahi", desc: "Classic spicy karahi cooked in a traditional wok with fresh tomatoes and ginger.", price: "Rs. 1600", img: "https://i.ytimg.com/vi/HSPDArjEwJM/maxresdefault.jpg" },
-  { name: "Beef Biryani", desc: "Fragrant basmati rice cooked with tender mutton and exotic spices.", price: "Rs. 250", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdsOBGpCk69qM66DHpQ0a95oAccHh8bK2IfllFuu2oF5dbfhs3WKCHFL_gNgp5U79M2Ds&usqp=CAU" },
-  { name: "Seekh Kebab", desc: "Minced chicken/beef kebabs, seasoned and grilled to perfection.", price: "Rs. 600", img: "https://kfoods.com/images1/newrecipeicon/seekh-kabab_7148.jpg" },
-  { name: "BM Supreme Pizza", desc: "Boneless chicken marinated and stuffed with cheese, baked in a tandoor.", price: "Rs. 900", img: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/ba/f5/c6/the-best-pizza-we-ever.jpg?w=900&h=-1&s=1" },
+  { name: "Chicken Karahi", desc: "Classic spicy karahi cooked in a traditional wok with fresh tomatoes and ginger.", price: "Rs. 1600", img: "https://www.shutterstock.com/image-photo/desi-chicken-karahi-topping-green-600nw-2390069501.jpg" },
+  { name: "Beef Biryani", desc: "Fragrant basmati rice cooked with tender mutton and exotic spices.", price: "Rs. 250", img: "https://keralafoodchannel.com/wp-content/uploads/2024/11/Malabari-Beef-Biryani-Recipe-Kerala-Food-Channel.jpg" },
+  { name: "Seekh Kebab", desc: "Minced chicken/beef kebabs, seasoned and grilled to perfection.", price: "Rs. 600", img: "https://static01.nyt.com/images/2019/09/25/dining/aw-lamb-kebabs/aw-lamb-kebabs-threeByTwoMediumAt2X.jpg" },
+  { name: "BM Supreme Pizza", desc: "Boneless chicken marinated and stuffed with cheese, baked in a tandoor.", price: "Rs. 900", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLEYJU6VZ8O0env8nDmOX5fouOqSptTLx9Uw&s" },
 ];
 
 export const reviews = [
