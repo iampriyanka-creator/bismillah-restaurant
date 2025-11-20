@@ -13,6 +13,7 @@ const Footer = () => {
         </div>
         <p>&copy; {new Date().getFullYear()} Bismillah Restaurant. All Rights Reserved.</p>
         <p>Society Phase 1, Jamshoro</p>
+        <p>Designed & Developed by Priyanka</p>
       </div>
     </footer>
   );
